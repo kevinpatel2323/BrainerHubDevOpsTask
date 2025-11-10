@@ -1,0 +1,4 @@
+name: brainerhub-azure
+runtime: nodejs
+description: BrainerHub Next.js application on Azure Kubernetes Service
+

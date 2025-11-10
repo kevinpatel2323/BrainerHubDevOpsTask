@@ -1,0 +1,24 @@
+{
+  "name": "brainerhub-infrastructure",
+  "version": "1.0.0",
+  "description": "Pulumi infrastructure for BrainerHub on Azure",
+  "main": "index.ts",
+  "scripts": {
+    "build": "tsc",
+    "preview": "pulumi preview",
+    "up": "pulumi up",
+    "destroy": "pulumi destroy"
+  },
+  "dependencies": {
+    "@pulumi/pulumi": "^3.0.0",
+    "@pulumi/azure": "^5.0.0",
+    "@pulumi/azure-native": "^2.0.0",
+    "@pulumi/kubernetes": "^4.0.0",
+    "@pulumi/docker": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
+

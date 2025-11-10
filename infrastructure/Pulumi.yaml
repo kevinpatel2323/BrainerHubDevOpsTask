@@ -1,0 +1,4 @@
+name: brainerhub-azure
+runtime: nodejs
+description: BrainerHub infrastructure on Azure Kubernetes Service
+

@@ -1,0 +1,16 @@
+config:
+  azure-native:location: West US 2
+  brainerhub-azure:location: West US 2
+  brainerhub-azure:nodeCount: "2"
+  brainerhub-azure:nodeSize: Standard_DC2s_v3
+  brainerhub-azure:adminUsername: azureuser
+  brainerhub-azure:dbHost: postgres-service
+  brainerhub-azure:dbPort: "5432"
+  brainerhub-azure:dbUser: postgres
+  brainerhub-azure:dbName: brainerhub
+  brainerhub-azure:dbSynchronize: "true"
+  brainerhub-azure:dbLogging: "false"
+  brainerhub-azure:appReplicas: "2"
+  brainerhub-azure:clientId: b55722e8-a2e7-4faa-94e6-1152c739ff01
+  brainerhub-azure:clientSecret:
+    secure: AAABAJEQAUvHyzPLgas9RNj6BmFgDHxm9u6HfpAm9pdi59ajenjzQ8tQG2w9nltIMxp4JthkKxbHWoZNdacDPZu2cLLNFEqb
